@@ -1,0 +1,28 @@
+DASHBOARD --> yöneticinin ana sayfasıdır. 
+İlk aşamada salon, üye ve eğitmen sayısını gösterir.
+
+GIT --> Bilgisayarda değişiklik geçmişini tutar. 
+
+GitHub --> Aynı projenin uzakta veya bir serverda barındırılan kopyasını görmemizi sağlar
+* git geçmişine commit almak, bir dosyayı kaydetmek ve GitHub'a push etmek karıştırılmaması gereken 3 ayrı işlemdir.
+
+--- Proje Kurulumuna Başlarken Kontrol Edilmesi Gereken Versiyonların Komutları ---
+* node -v (Node.js)
+* npm -v 
+* git --version
+
+NOT: react-dom tarayıcıda reactı çalıştıran pakettir.
+
+NOT: Bağımlılıklarını ikinci satırda kuruyor.
+
+NOT: npm run dev komutu package.json paket içindeki dev komutunu çalıştırır vite bir geliştirme sunucusu başlatır ve terminalde local tesisi verir.
+genellikle localhost 5173 görürüz ancak port doluysa başka bir port kullanılabilir sunucuyu açık tutuğumuz sürece dosya değişikliklerini gerçek zamanlı görebilirz bir yenilik varsa gözüküyor demektir yani
+
+NOT: src/App.jsx ve src/App.css Ekranın yapısını App.jsx, görünümünü App.css belirler.
+--> package.json içinde paket adları ve npm komutları, package-lock.json içerisindede npm in çözdüğü sürümler bulunur.
+--> node_moddules klasoru npm tarafından tekrar üretilebilir ve gite eklenmez .gitignore dosyasını şablon içerisinde oluşturduğu şekilde koruruz
+
+Not: Github da githubdaki porje eski dosyalar gözüküyorsa projede aşağıdaki üç soruya sırasıyla bakılacak
+1. Dosya kaydolmuş mu (ctrl+s atmış mıyız?)
+2. Commit oluşturulmuş mu 
+3. Doğru branche pushlanmış mı
